@@ -1,5 +1,5 @@
 # Flyer-40-lr
-A custom designed 4 inch true-X fpv frame and flight-controller design anyone can copy.
+A custom-designed 4-inch true-X fpv frame and flight-controller design anyone can copy.
 
 
 ![License](https://img.shields.io/badge/License-CC_BY_NC_4.0-red)
