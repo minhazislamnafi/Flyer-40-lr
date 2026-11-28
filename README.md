@@ -13,3 +13,40 @@ A custom designed 4 inch true-X fpv frame and flight-controller design anyone ca
 The use and operation of this drone may require regulatory licenses or permits in certain countries. This project is experimental and is provided "as is," without any guarantee of safety or reliability. And it's licensed under the [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](LICENSE.md) license. You may copy, modify, and build this hardware for personal or educational use, **but commercial manufacturing or selling without prior authorization is strictly prohibited.**
 
 USE AT YOUR OWN RISK.
+
+
+# Specifications
+
+## Frame
+
+Frame Size: 4-inch.
+
+Frame type: True-X
+
+Frame wheelbase: 180mm
+
+Recommended motor: 1804 – 3500KV(4s) / 2400KV(6s)
+
+Propeller: Gemfan 4024 bi-blade.
+
+Battery Support: 3S – 8S LiPo.
+
+Suggested battery: (900-2000)mah 4s lipo/ 21700 4s pack(Linkdata 65p)
+
+## flight controler
+
+Flight Controller: Custom-designed STM32H743 FC.
+
+Firmware: Betaflight.
+
+RC Protocol: ELRS, CSRF, frSky (anything that betaflight supports)
+
+Ports: 10xUART, 2xI2C, 1xSBUS, 1XUSB
+
+Navigation: GPS supported.
+
+gps compatibility: any 15*15mm gps (m10 mini suggested)
+
+Use Case: Long-range FPV, exploration, and experimental flight testing.
+
+
