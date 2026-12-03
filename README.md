@@ -44,7 +44,7 @@ Flight Controller: Custom-designed STM32H743 FC.
 
 Firmware: Betaflight.
 
-RC Protocol: ELRS, CSRF, frSky (anything that betaflight supports)
+RC Protocol: ELRS, CSRF, frSky (anything that Betaflight supports)
 
 Ports: 10xUART, 2xI2C, 1xSBUS, 1XUSB
 
@@ -55,3 +55,5 @@ gps compatibility: any 15*15mm gps (m10 mini suggested)
 Use Case: Long-range FPV, exploration, and experimental flight testing.
 
 
+# Flight Controller Wiring Diagram
+<img width="5747" height="4310" alt="H743 FC Wiring diagram" src="https://github.com/user-attachments/assets/8a14ec1d-0060-4a98-b88f-0f8b4f209880" />
