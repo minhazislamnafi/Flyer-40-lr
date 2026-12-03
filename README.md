@@ -22,9 +22,7 @@ The use and operation of this drone may require regulatory licenses or permits i
 USE AT YOUR OWN RISK.
 
 
-# Specifications
-
-## Frame
+# Frame Specifications
 
 Frame Size: 4-inch.
 
@@ -40,7 +38,10 @@ Battery Support: 3S – 8S LiPo.
 
 Suggested battery: (900-2000)mah 4s lipo/ 21700 4s pack(Linkdata 65p)
 
-## flight controler
+
+
+
+## Flight controller Specifications
 
 Flight Controller: Custom-designed STM32H743 FC.
 
