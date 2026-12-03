@@ -39,6 +39,10 @@ Battery Support: 3S – 8S LiPo.
 Suggested battery: (900-2000)mah 4s lipo/ 21700 4s pack(Linkdata 65p)
 
 
+# Addressable LED for each Arm
+
+<img width="3404" height="1992" alt="Arm led" src="https://github.com/user-attachments/assets/d56c78b4-0b91-47ad-a862-8f4676a3e863" />
+
 
 
 # Flight controller Specifications
