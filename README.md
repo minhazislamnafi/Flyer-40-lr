@@ -44,6 +44,9 @@ Suggested battery: (900-2000)mah 4s lipo/ 21700 4s pack(Linkdata 65p)
 <img width="3404" height="1992" alt="Arm led" src="https://github.com/user-attachments/assets/d56c78b4-0b91-47ad-a862-8f4676a3e863" />
 
 
+# Flight Controller Schematics
+<img width="1169" height="829" alt="Schematic_flight-controller-std_2026-12-03" src="https://github.com/user-attachments/assets/f55add05-361e-4fcc-a770-3c17f4161e2d" />
+
 
 # Flight controller Specifications
 
