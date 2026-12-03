@@ -9,7 +9,8 @@ A custom-designed 4-inch true-X fpv frame and flight-controller design anyone ca
 
 # Drome Frame
 <img width="1301" height="811" alt="Screenshot 2026-11-06 205613-Photoroom" src="https://github.com/user-attachments/assets/2c1a468b-f090-4719-890a-eb74bd01fa6c" />
-[OnShape source Link](https://cad.onshape.com/documents/7767b299826ee28d6d3bc6e0/w/ce6efcca4145f2af4c77c21c/e/e4eb970760f7e7a3b4f4810b?renderMode=0&uiState=6b117f2cd63886dd8df93f52)
+
+[Onshape](https://cad.onshape.com/documents/7767b299826ee28d6d3bc6e0/w/ce6efcca4145f2af4c77c21c/e/e4eb970760f7e7a3b4f4810b?renderMode=0&uiState=6b117f2cd63886dd8df93f52)
 
 # Flight Controller
 <img width="2400" height="1799" alt="H743 FC Wiring diagram (6)-Photoroom" src="https://github.com/user-attachments/assets/81ae7666-0914-4d6c-807b-c75680ca0992" />
