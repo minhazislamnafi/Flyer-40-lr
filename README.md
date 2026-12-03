@@ -7,6 +7,8 @@ A custom-designed 4-inch true-X fpv frame and flight-controller design anyone ca
 ![pcb](https://img.shields.io/badge/FC_H743-v1.0-blue)
 ![Size](https://img.shields.io/badge/4inch-3~8S-cyan)
 
+<img width="1301" height="811" alt="Screenshot 2026-11-06 205613-Photoroom" src="https://github.com/user-attachments/assets/2c1a468b-f090-4719-890a-eb74bd01fa6c" />
+
 # Zine
 
 ⚠️ Disclaimer
