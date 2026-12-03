@@ -7,9 +7,12 @@ A custom-designed 4-inch true-X fpv frame and flight-controller design anyone ca
 ![pcb](https://img.shields.io/badge/FC_H743-v1.0-blue)
 ![Size](https://img.shields.io/badge/4inch-3~8S-cyan)
 
+# Drome Frame
 <img width="1301" height="811" alt="Screenshot 2026-11-06 205613-Photoroom" src="https://github.com/user-attachments/assets/2c1a468b-f090-4719-890a-eb74bd01fa6c" />
 
-# Zine
+# Flight Controller
+<img width="2400" height="1799" alt="H743 FC Wiring diagram (6)-Photoroom" src="https://github.com/user-attachments/assets/81ae7666-0914-4d6c-807b-c75680ca0992" />
+
 
 ⚠️ Disclaimer
 The use and operation of this drone may require regulatory licenses or permits in certain countries. This project is experimental and is provided "as is," without any guarantee of safety or reliability. And it's licensed under the [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](LICENSE) license. You may copy, modify, and build this hardware for personal or educational use, **but commercial manufacturing or selling without prior authorization is strictly prohibited.**
